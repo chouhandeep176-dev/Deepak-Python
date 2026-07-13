@@ -1,0 +1,5 @@
+e = open("demo.txt", "a")
+file.write("item 1\n")
+file.write("item 2\n")
+file.write("item 3\n")
+file.close()
